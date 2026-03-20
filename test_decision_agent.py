@@ -1,0 +1,3 @@
+from src.agents.decision_agent import generate_decision_recommendations
+
+generate_decision_recommendations()

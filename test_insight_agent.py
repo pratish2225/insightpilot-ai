@@ -1,0 +1,3 @@
+from src.agents.insight_agent import generate_business_insights
+
+generate_business_insights()

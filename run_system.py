@@ -1,0 +1,3 @@
+from src.orchestrator.workflow import run_autonomous_data_scientist
+
+run_autonomous_data_scientist()
